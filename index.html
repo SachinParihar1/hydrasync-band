@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HydraSync Band | The Future of Wearables</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/design.css">
+    <link rel="stylesheet" href="./css/specs.css">
+    <link rel="stylesheet" href="./css/preorder.css">
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="logo-text">Hydra</span><span class="logo-accent">Sync</span>
+        </div>
+        <div class="nav-content">
+            <ul class="nav-links">
+                <li><a href="#design-hero" class="nav-link">Design</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#specs-hero" class="nav-link">Specs</a></li>
+            </ul>
+            <div class="nav-action">
+                <a href="#preorder-hero" class="nav-btn">Pre-Order</a>
+            </div>
+        </div>
+        <div class="burger-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1>HYDRASYNC</h1>
+            <p>Loading Experience (<span id="progress">0</span>%)</p>
+        </div>
+    </div>
+
+    <!-- Canvas that will be pinned while scrolling -->
+    <div class="canvas-container" id="canvas-container">
+        <canvas id="hero-canvas"></canvas>
+    </div>
+
+    <!-- Scrollytelling Text Panels -->
+    <div class="scroll-content">
+        
+        <section class="panel">
+            <!-- First text block removed to show the watch background -->
+        </section>
+
+        
+
+        <section class="panel">
+            <div class="text-block right">
+                <h2 class="reveal-text">Seamless Connection</h2>
+                <p class="reveal-text">Your health, notifications, and rhythm, perfectly synchronized.</p>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="text-block left">
+                <h2 class="reveal-text">Built for Extremes</h2>
+                <p class="reveal-text">Waterproof, durable, and ready for whatever you throw at it.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Final Page that scrolls OVER the fixed canvas -->
+    <section class="final-page">
+        <div class="final-content">
+            <h2 class="creative-title">HydraSync</h2>
+            <p class="creative-subtitle">The journey starts here.</p>
+            <button class="cta-btn final-cta">Discover More</button>
+            <p class="tagline">Real-time hydration intelligence powered by AI.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 1 — HERO (TOP) -->
+    <section id="design-hero" class="design-hero">
+        <div class="hero-content slide-up">
+            <h1 class="hero-headline">Crafted for Precision.</h1>
+            <p class="hero-subtext">Minimal form. Maximum intelligence.</p>
+        </div>
+        <div class="hero-image-container fade-in">
+            <div class="center-product image-wrapper">
+                <img src="./assets/precision.jpg" alt="HydraSync Band" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — DESIGN DETAILS -->
+    <section class="design-details">
+        <h2 class="section-headline slide-up">Every Detail Matters.</h2>
+        <div class="details-grid">
+            <div class="detail-item fade-in">
+                <div class="detail-image">
+                    <div class="edge-view" style="border-radius: 30px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); overflow: hidden;">
+                        <img src="./assets/curved-display.jpg" alt="Smooth curved display" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Smooth curved display</h3>
+                </div>
+            </div>
+            <div class="detail-item fade-in">
+                <div class="detail-text right-align">
+                    <h3>Seamless body finish</h3>
+                </div>
+                <div class="detail-image">
+                    <div class="texture-view" style="border-radius: 30px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); overflow: hidden; height: 100%;">
+                        <img src="./assets/Gemini_Generated_Image_ouxmqpouxmqpouxm.png" alt="Seamless body finish" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+            <div class="detail-item fade-in">
+                <div class="detail-image">
+                    <div class="light-view" style="border-radius: 30px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); overflow: hidden;">
+                        <img src="./assets/Gemini_Generated_Image_o5qpnoo5qpnoo5qp.png" alt="Precision edge lighting" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+                <div class="detail-text">
+                    <h3>Precision edge lighting</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — MATERIAL & COMFORT -->
+    <section class="material-comfort">
+        <div class="comfort-content slide-up">
+            <h2 class="section-headline">Built to Feel Right.</h2>
+            <ul class="comfort-list">
+                <li>Skin-friendly band</li>
+                <li>Lightweight structure</li>
+                <li>Durable premium finish</li>
+            </ul>
+        </div>
+        <div class="comfort-image fade-in">
+            <div class="wrist-view" style="border-radius: 40px; box-shadow: 0 30px 60px rgba(0,0,0,0.6), 0 0 40px rgba(0, 255, 255, 0.2); overflow: hidden; border: 1px solid rgba(255,255,255,0.1);">
+                <img src="./assets/edge-lighting.png" alt="Built to Feel Right" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — LIGHTING DESIGN (Features) -->
+    <section id="features" class="lighting-design">
+        <h2 class="section-headline center-text slide-up">Light That Speaks.</h2>
+        <p class="lighting-subtext fade-in">Adaptive LED system</p>
+        
+        <div class="lighting-showcase">
+            <div class="light-version fade-up">
+                <div class="band-vertical blue-glow" style="overflow: hidden; display: flex; justify-content: center; align-items: center;">
+                    <img src="./assets/band-blue.png" alt="Blue Hydrated" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p>Blue (Hydrated)</p>
+            </div>
+            <div class="light-version fade-up delay-1">
+                <div class="band-vertical yellow-glow" style="overflow: hidden; display: flex; justify-content: center; align-items: center;">
+                    <img src="./assets/band-yellow.png" alt="Yellow Moderate" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p>Yellow (Moderate)</p>
+            </div>
+            <div class="light-version fade-up delay-2">
+                <div class="band-vertical red-glow" style="overflow: hidden; display: flex; justify-content: center; align-items: center;">
+                    <img src="./assets/band-red.png" alt="Red Low" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p>Red (Low)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — UI DESIGN -->
+    <section class="ui-design">
+        <div class="ui-container">
+            <div class="ui-text slide-up">
+                <h2 class="section-headline">Clarity in Every Pixel.</h2>
+                <ul class="ui-list">
+                    <li>Vertical UI interface</li>
+                    <li>Clear hydration percentage</li>
+                    <li>Minimal and distraction-free</li>
+                </ul>
+            </div>
+            <div class="ui-image fade-in">
+                <div class="screen-closeup" style="border-radius: 30px; overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);">
+                    <img src="./assets/screen-closeup.png" alt="Clarity in Every Pixel" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — FINAL STATEMENT -->
+    <section class="final-statement">
+        <div class="final-statement-bg">
+            <div class="faded-bg-product" style="width: 100%; height: 100%; opacity: 0.5;">
+                <img src="./assets/faded-bg.png" alt="Designed to Disappear" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+        <h1 class="statement-headline slide-up">Designed to Disappear.<br>Built to Perform.</h1>
+    </section>
+
+    <!-- SPECS PAGE SECTIONS -->
+
+    <!-- SECTION 1 — HERO (TOP) -->
+    <section id="specs-hero" class="specs-section specs-hero">
+        <div class="specs-hero-text">
+            <h2>Technical Excellence.</h2>
+            <p>Engineered with precision. Built for performance.</p>
+        </div>
+        <div class="specs-hero-image">
+            <div class="specs-hero-img" style="border-radius: 40px; overflow: hidden; box-shadow: 0 20px 50px rgba(0, 255, 255, 0.2);">
+                <img src="./assets/specs-hero.png" alt="Technical Excellence" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — GENERAL SPECIFICATIONS -->
+    <section class="specs-section specs-grid-section">
+        <h3 class="specs-title">Overview</h3>
+        <div class="specs-2col-grid">
+            <div class="spec-row">
+                <span class="spec-label">Product Name</span>
+                <span class="spec-value">HydraSync Band</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Category</span>
+                <span class="spec-value">Smart Hydration Wearable</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Weight</span>
+                <span class="spec-value">Ultra-lightweight (~30–40g)</span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Fit</span>
+                <span class="spec-value">Adjustable universal fit</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — BATTERY & POWER -->
+    <section class="specs-section specs-list-section">
+        <h3 class="specs-title">Battery</h3>
+        <div class="specs-list">
+            <div class="spec-list-item">
+                <span class="spec-icon">🔋</span>
+                <div>
+                    <span class="spec-label block">Battery Life</span>
+                    <span class="spec-value">Up to 5–7 days</span>
+                </div>
+            </div>
+            <div class="spec-list-item">
+                <span class="spec-icon">⚡</span>
+                <div>
+                    <span class="spec-label block">Charging Type</span>
+                    <span class="spec-value">Magnetic charging</span>
+                </div>
+            </div>
+            <div class="spec-list-item">
+                <span class="spec-icon">⏳</span>
+                <div>
+                    <span class="spec-label block">Charging Time</span>
+                    <span class="spec-value">~1.5–2 hours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — SENSORS & TECHNOLOGY -->
+    <section class="specs-section specs-cards-section">
+        <h3 class="specs-title">Sensors</h3>
+        <div class="specs-cards-grid">
+            <div class="spec-card">
+                <h4>Hydration detection sensor</h4>
+            </div>
+            <div class="spec-card">
+                <h4>Skin temperature sensor</h4>
+            </div>
+            <div class="spec-card">
+                <h4>Sweat level analysis</h4>
+            </div>
+            <div class="spec-card">
+                <h4>Activity tracking sensor</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — WATER RESISTANCE -->
+    <section class="specs-section specs-durability-section">
+        <div class="water-ripple-bg"></div>
+        <div class="durability-content">
+            <h3 class="specs-title center">Durability</h3>
+            <ul class="specs-simple-list center">
+                <li>Sweat resistant</li>
+                <li>Splash proof</li>
+                <li>Daily water exposure safe</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — DISPLAY & UI -->
+    <section class="specs-section specs-display-section">
+        <div class="specs-display-content">
+            <h3 class="specs-title">Display</h3>
+            <ul class="specs-simple-list">
+                <li>Minimal LED display</li>
+                <li>Vertical UI layout</li>
+                <li>Real-time hydration percentage</li>
+                <li>Color-coded feedback system (Blue / Yellow / Red)</li>
+            </ul>
+        </div>
+        <div class="specs-display-preview">
+            <div class="ui-vertical-preview" style="border-radius: 30px; overflow: hidden; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);">
+                <img src="./assets/ui-preview.png" alt="UI Display" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — CONNECTIVITY -->
+    <section class="specs-section specs-list-section">
+        <h3 class="specs-title">Connectivity</h3>
+        <ul class="specs-simple-list large-list">
+            <li>📶 Bluetooth Low Energy (BLE)</li>
+            <li>📱 Mobile App Support</li>
+            <li>🔄 Android & iOS compatible</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 8 — MATERIAL & BUILD -->
+    <section class="specs-section specs-material-section">
+        <h3 class="specs-title center">Materials</h3>
+        <div class="specs-3col-grid">
+            <div class="material-block">
+                <h4>Body</h4>
+                <p>Lightweight composite material</p>
+            </div>
+            <div class="material-block">
+                <h4>Band</h4>
+                <p>Skin-friendly silicone</p>
+            </div>
+            <div class="material-block">
+                <h4>Finish</h4>
+                <p>Matte premium coating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 — OPERATING CONDITIONS -->
+    <section class="specs-section specs-environment-section">
+        <h3 class="specs-title center">Environment</h3>
+        <div class="environment-block">
+            <p><span class="spec-label">Operating Temperature:</span> 0°C to 45°C</p>
+            <p>Designed for indoor & outdoor use</p>
+        </div>
+    </section>
+
+    <!-- SECTION 10 — FINAL LINE -->
+    <section class="specs-section specs-final-section">
+        <h2 class="specs-final-text">Engineered for Accuracy.<br>Designed for Life.</h2>
+    </section>
+
+    <!-- PRE-ORDER SECTIONS -->
+
+    <!-- SECTION 1 — HERO (CONVERSION FOCUS) -->
+    <section id="preorder-hero" class="preorder-section preorder-hero">
+        <div class="preorder-hero-content slide-up">
+            <h1 class="preorder-headline">Hydration, Perfected.</h1>
+            <p class="preorder-subtext">The world’s first hydration intelligence band.</p>
+            <a href="#preorder-pricing" class="cta-btn massive-cta">👉 Pre-Order Now</a>
+            <p class="early-access-note">Limited Early Access Available</p>
+        </div>
+        <div class="preorder-hero-image fade-in">
+            <div class="preorder-product-glow" style="border-radius: 50px; overflow: hidden; box-shadow: 0 0 80px rgba(0, 255, 255, 0.4);">
+                <img src="./assets/preorder-glow.png" alt="Pre-order HydraSync" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2 — WHY PRE-ORDER -->
+    <section class="preorder-section why-preorder">
+        <h2 class="section-headline center-text slide-up">Why HydraSync?</h2>
+        <div class="preorder-grid slide-up">
+            <div class="preorder-card">
+                <span class="icon">🛡️</span>
+                <h3>Prevent dehydration before it starts</h3>
+            </div>
+            <div class="preorder-card">
+                <span class="icon">🧠</span>
+                <h3>Real-time hydration intelligence</h3>
+            </div>
+            <div class="preorder-card">
+                <span class="icon">🔔</span>
+                <h3>Smart alerts based on your body</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3 — EARLY ACCESS BENEFITS -->
+    <section class="preorder-section early-benefits">
+        <h2 class="section-headline center-text slide-up">Early Access Benefits</h2>
+        <div class="preorder-grid highlight-cards slide-up">
+            <div class="preorder-card gold-glow">
+                <h3>Exclusive early delivery</h3>
+            </div>
+            <div class="preorder-card gold-glow">
+                <h3>Special launch pricing</h3>
+            </div>
+            <div class="preorder-card gold-glow">
+                <h3>Priority feature updates</h3>
+            </div>
+            <div class="preorder-card gold-glow">
+                <h3>Limited edition access</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4 — PRICING -->
+    <section id="preorder-pricing" class="preorder-section pricing-section">
+        <h2 class="section-headline center-text slide-up">Launch Pricing</h2>
+        <div class="pricing-card fade-in">
+            <p class="original-price">Original Price: ₹4,999</p>
+            <h3 class="early-price">Early Price: <span>₹2,999</span></h3>
+            <div class="save-badge">You Save ₹2,000</div>
+            <a href="#" class="cta-btn pricing-cta">👉 Reserve Your Unit</a>
+        </div>
+    </section>
+
+    <!-- SECTION 5 — URGENCY (VERY IMPORTANT) -->
+    <section class="preorder-section urgency-section fade-in">
+        <div class="urgency-banner pulse-glow">
+            <h2>Limited Availability</h2>
+            <p>Only <span class="units-left">127</span> units left – High demand expected</p>
+        </div>
+    </section>
+
+    <!-- SECTION 6 — WHAT YOU GET -->
+    <section class="preorder-section whats-included">
+        <div class="included-content slide-up">
+            <h2 class="section-headline">What’s Included</h2>
+            <ul class="preorder-list">
+                <li><span>⌚</span> HydraSync Band</li>
+                <li><span>🔌</span> Magnetic Charger</li>
+                <li><span>📖</span> Quick Start Guide</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 7 — THE TEAM -->
+    <section class="preorder-section team-section" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem;">
+        <div class="team-container slide-up" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; width: 100%;">
+            <div class="team-image-frame" style="height: 65vh; max-height: 700px; aspect-ratio: 4/5; border-radius: 40px; overflow: hidden; box-shadow: 0 30px 60px rgba(0, 255, 255, 0.15), 0 0 50px rgba(0, 0, 0, 0.9); border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.5s ease; cursor: pointer;" onmouseover="this.style.transform='scale(1.05) translateY(-10px)'; this.style.boxShadow='0 40px 80px rgba(0, 255, 255, 0.4), 0 0 60px rgba(0, 0, 0, 0.9)';" onmouseout="this.style.transform='scale(1) translateY(0)'; this.style.boxShadow='0 30px 60px rgba(0, 255, 255, 0.15), 0 0 50px rgba(0, 0, 0, 0.9)';">
+                <img src="./assets/creators.png" alt="The creative minds behind HydraSync" style="width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+            </div>
+            <h2 class="section-headline center-text" style="font-size: 2.5rem; letter-spacing: 1px; margin-top: 10px;">The creative minds behind HydraSync</h2>
+        </div>
+    </section>
+
+    <!-- SECTION 8 — TRUST & ASSURANCE -->
+    <section class="preorder-section trust-section">
+        <h2 class="section-headline center-text slide-up">Secure & Reliable</h2>
+        <div class="preorder-grid slide-up">
+            <div class="trust-card">
+                <span class="icon">💳</span>
+                <h3>Safe payment methods</h3>
+            </div>
+            <div class="trust-card">
+                <span class="icon">🏆</span>
+                <h3>1-year warranty</h3>
+            </div>
+            <div class="trust-card">
+                <span class="icon">🎧</span>
+                <h3>Customer support available</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9 — FINAL CTA (STRONG CLOSE) -->
+    <section class="preorder-section final-cta-section">
+        <div class="final-cta-content slide-up">
+            <h1 class="massive-headline">Don’t Wait for Dehydration.</h1>
+            <p class="final-subtext">Stay ahead. Stay optimized.</p>
+            <a href="#preorder-hero" class="cta-btn giant-cta">👉 Pre-Order HydraSync</a>
+        </div>
+    </section>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
